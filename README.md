@@ -2,8 +2,6 @@
 
 I'm **Dave**, a Next.js developer based in South Africa.
 
-If an idea pops into my head, chances are I'll build it and ship it.
-
 My main tech stack is **Next.js, TypeScript, Tailwind CSS, and Node.js**. My favorite tools are **Vercel, Figma, and VS Code** (with way too many extensions).
 
 I've built **40+ total projects** — with **20 deployed on GitHub** (8 public, 12 private). The rest were freelance work or learning experiments that never made it to GitHub.

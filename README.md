@@ -18,7 +18,6 @@ I'm currently in my **2nd year of an IT Diploma** at Richfield Graduate Institut
 | **Frontend** | Next.js, TypeScript, Tailwind CSS, HTML |
 | **Backend** | Node.js |
 | **Database** | Supabase, Firebase, Convex, Sanity Studio |
-| **Auth** | NextAuth, Clerk |
 | **AI / APIs** | OpenAI, AI SDK |
 | **Payments** | Stripe |
 | **Deployment** | Vercel |

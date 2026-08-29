@@ -1,6 +1,6 @@
 # Hey there! 
 
-I'm **Dave**, a Next.js developer based in Pretoria, South Africa.
+I'm **Dave**, a Next.js developer based in South Africa.
 
 If an idea pops into my head, chances are I'll build it and ship it.
 

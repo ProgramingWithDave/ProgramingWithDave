@@ -1,14 +1,10 @@
 
 
-I'm **Dave**, a Next.js developer based in South Africa.
+I'm a Next.js developer based in South Africa, currently studying and freelancing while building real-world projects.
 
-My main tech stack is **Next.js, TypeScript, Tailwind CSS, and Node.js**. My favorite tools are **Vercel, Figma, and VS Code** (with way too many extensions).
+I enjoy the full journey of building software — especially database design. I like building relational schemas using entity-relationship diagrams. I'm still strengthening this foundation, but I get noticeably better with every project I take on. 
 
-I've built **40+ total projects** — with **20 deployed on GitHub** (8 public, 12 private). The rest were freelance work or learning experiments that never made it to GitHub.
-
-My favorite build so far? Probably the AI-powered SaaS platform I built with OpenAI and Stripe. Still feels like magic every time I run it.
-
-I'm currently in my **2nd year of an IT Diploma** at Richfield Graduate Institute of Technology, while taking on freelance contracts on the side.
+Right now, my core stack is Next.js with Node, React, TypeScript, and JavaScript. I've got authentication well figured out and am deepening my understanding of role-based access control through hands-on projects. On deployment, I've only used Vercel so far — but I'm actively expanding into AWS, Cloudflare, and DevOps territory.
 ---
 
 ## 🛠 Tech Stack
@@ -17,7 +13,7 @@ I'm currently in my **2nd year of an IT Diploma** at Richfield Graduate Institut
 |----------|--------------|
 | **Frontend** | Next.js, TypeScript, Tailwind CSS, HTML |
 | **Backend** | Node.js |
-| **Database** | Supabase, Firebase, Convex, Sanity Studio |
+| **Database** | Supabase, Convex, Sanity Studio, Firebase |
 | **AI / APIs** | OpenAI, AI SDK |
 | **Payments** | Stripe |
 | **Deployment** | Vercel |

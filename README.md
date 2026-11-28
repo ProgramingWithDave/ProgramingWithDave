@@ -1,4 +1,4 @@
-# Hey there! 
+
 
 I'm **Dave**, a Next.js developer based in South Africa.
 

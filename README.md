@@ -5,6 +5,7 @@ I'm a Next.js developer based in South Africa, currently studying and freelancin
 I enjoy the full journey of building software — especially database design. I like building relational schemas using entity-relationship diagrams. I'm still strengthening this foundation, but I get noticeably better with every project I take on. 
 
 Right now, my core stack is Next.js with Node, React, TypeScript, and JavaScript. I've got authentication well figured out and am deepening my understanding of role-based access control through hands-on projects. On deployment, I've only used Vercel so far — but I'm actively expanding into AWS, Cloudflare, and DevOps territory.
+
 ---
 
 ## 🛠 Tech Stack

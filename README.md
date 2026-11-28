@@ -1,10 +1,11 @@
 
-
-I'm a Next.js developer based in South Africa, currently studying and freelancing while building real-world projects.
+ developer 
+📦 40+ total projects built • 20 pushed to GitHub (8 public, 12 private)  
+I'm a Full stack Web developer, based in South Africa, currently studying and freelancing while building projects. Proficient at using Node.js, Next.js, react.js to create websites and database weather need be sql or noSql.
 
 I enjoy the full journey of building software — especially database design. I like building relational schemas using entity-relationship diagrams. I'm still strengthening this foundation, but I get noticeably better with every project I take on. 
 
-Right now, my core stack is Next.js with Node, React, TypeScript, and JavaScript. I've got authentication well figured out and am deepening my understanding of role-based access control through hands-on projects. On deployment, I've only used Vercel so far — but I'm actively expanding into AWS, Cloudflare, and DevOps territory.
+Right now, my core stack is Next.js with Node, React, TypeScript, and JavaScript. I've got authentication well figured out and am deepening my understanding of role-based access control through hands-on projects building a dashboard. On deployment, I've only used Vercel so far — but I'm actively expanding into AWS, Cloudflare, and DevOps territory.
 
 ---
 
@@ -13,7 +14,7 @@ Right now, my core stack is Next.js with Node, React, TypeScript, and JavaScript
 | Category | Technologies |
 |----------|--------------|
 | **Frontend** | Next.js, TypeScript, Tailwind CSS, HTML |
-| **Backend** | Node.js |
+| **Backend** | Node.js | 
 | **Database** | Supabase, Convex, Sanity Studio, Firebase |
 | **AI / APIs** | OpenAI, AI SDK |
 | **Payments** | Stripe |

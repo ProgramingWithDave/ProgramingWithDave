@@ -1,7 +1,6 @@
 
- developer 
-📦 40+ total projects built • 20 pushed to GitHub (8 public, 12 private)  
-I'm a Full stack Web developer, based in South Africa, currently studying and freelancing while building projects. Proficient at using Node.js, Next.js, react.js to create websites and database weather need be sql or noSql.
+Hey there Im Dave
+Full stack Web developer, based in South Africa, currently studying and freelancing while building projects, Built over 20 projects, Proficient at using Node.js, Next.js, react.js to create websites and database weather need be sql or noSql.
 
 I enjoy the full journey of building software — especially database design. I like building relational schemas using entity-relationship diagrams. I'm still strengthening this foundation, but I get noticeably better with every project I take on. 
 
